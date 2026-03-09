@@ -1,0 +1,6 @@
+{
+    "spawn_chance": 100.0,
+    "fork_speed": 10,
+    "fork_color": "normal",
+    "sound_enabled": false
+}
