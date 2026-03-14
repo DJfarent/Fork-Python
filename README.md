@@ -1,96 +1,156 @@
-# Floating Fork 🍴
+# Floating Fork
 
-This is a very serious and important software project involving a fork floating across your desktop.
----
+Forks randomly appear when you press keys and drift across your monitor or monitors!
 
-## What it does
-
-A fork will appear on your screen and slowly drift across your desktop.
-
-If you have multiple monitors, the fork will bravely travel across all of them.
-No windows.  
-No borders.  
+Yes, this is pointless.
+Yes, that is the entire point.
 
 ---
 
-## Features
+# Features
 
-- Detects multiple monitors
-- Transparent floating fork
-- Smooth movement across the screen
-- Extremely unnecessary but mildly amusing
-
-Future ideas:
-
-- fork sound effects
-- settings for fork chances + color
-
----
-
-## Requirements
-
-Python 3.13+
-
-Libraries:
-
-Pillow  
-screeninfo
+*Spinning animated forks
+*Random fork spawn when pressing keys
+*Multi-monitor support
+*System tray icon
+*Settings menu
+*Adjustable settings
+*Fork limit to prevent lag
+*Adjustable fork size
+*Adjustable movement speed
+*Adjustable spin speed
+*Adjustable spawn chance
 
 ---
 
-## Installation
+# Project Structure
 
-Clone or download the repository.
+```
+Fork-Python
+│
+├── fork.py
+├── fork.gif
+├── fork.png
+├── settings.json
+├──pillow-12.1.1-cp313-cp313-win_amd64
+├──screeninfo-0.8.1-py3-none-any
+├── requirements.txt
+└── README.md
+```
 
-Then install the requirements:
+### File descriptions
 
+| File               | Purpose                   |
+| ------------------ | ------------------------- |
+| `fork.py`          | Main program              |
+| `fork.gif`         | Animated spinning fork    |
+| `fork.png`         | System tray + window icon |
+| `settings.json`    | Stores user settings      |
+| `requirements.txt` | Python libraries needed   |
+| `pillow`           |       Requirement!        |
+| `screeninfo`       |       Requirement!        |
+
+
+---
+
+# 📦 Requirements
+
+This project uses **Python 3.13+** and a few libraries.
+
+Exact versions listen in the github files if needed!
+
+Libraries used:
+
+* Pillow – image and GIF handling
+* pynput – global keyboard detection
+* pystray – system tray icon
+* screeninfo – monitor detection
+
+Install them with:
+
+```
 pip install -r requirements.txt
+```
 
-if not working.
-"pip install pillow-12.1.1-cp313-cp313-win_amd64.whl"
-"pip install screeninfo-0.8.1-py3-none-any"
-in the directory of where you cloned the github repo.
+or
+
+```
+python -m pip install -r requirements.txt
+```
 
 ---
 
-## Running
+# > Running the Program
 
-Run the script:
+Navigate to the project folder:
 
+```
+cd Fork-Python
+```
+
+Run:
+
+```
 python fork.py
+```
 
-A fork should appear and glide across your desktop.
+The program will start in the **system tray** (bottom-right corner of Windows).
 
-If it doesn't, the fork may be shy.
-
----
-
-## File Structure
-
-Fork-Python/
-
-fork.py → main program  
-fork.png → the fork image  
-requirements.txt → dependencies  
-README.md → this file
+You should see a **little fork icon**.
 
 ---
 
-## Future Plans
+# ⚙ Settings
 
-Possible future upgrades:
+Right click the **tray fork icon** → **Settings**
 
-- multiple forks wandering around
-- random spawn times
-- clicking the fork removes it
-- sound effects when forks appear
+You can adjust:
+
+| Setting      | What it does                              |
+| ------------ | ----------------------------------------- |
+| Spawn Chance | How often forks appear when pressing keys |
+| Fork Speed   | How fast forks move across the screen     |
+| Spin Speed   | How fast the fork animation spins         |
+| Fork Size    | Size of the forks                         |
+
+Settings are saved to:
+
+```
+settings.json
+```
+
+Changes apply **immediately** after pressing **Save Settings**.
+
+
+# ! Notes
+
+* The program runs **in the background**.
+* Forks spawn only when **keyboard input occurs**.
+* A fork limit prevents performance issues.
 
 ---
 
-## Warning
+# How do i turn off this shit?
 
-Running this program may result in:
+Right-click the tray icon and click:
 
-- forks
-- confusion
-- mild amusement
+```
+Exit
+```
+
+---
+
+# ? Possible Future Ideas
+
+Things that could be added later:
+
+* colors
+* spoons..
+
+---
+
+# 📜 License
+
+Do whatever you want with it.
+
+Just don't blame me if forks start taking over your desktop.

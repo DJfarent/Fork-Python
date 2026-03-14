@@ -1,6 +1,7 @@
 {
-    "spawn_chance": 100.0,
-    "fork_speed": 10,
-    "fork_color": "normal",
-    "sound_enabled": false
+    "spawn_chance": 0.03,
+    "fork_speed": 25,
+    "fork_spin_speed": 120,
+    "fork_size": 300,
+    "max_forks": 15
 }
